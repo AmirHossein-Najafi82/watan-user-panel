@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.php text diff=php
+*.js text
+*.css text
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+*.svg text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary

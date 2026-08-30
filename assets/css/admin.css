@@ -1,0 +1,440 @@
+.wup-admin{direction:rtl}.wup-admin-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:20px 0}.wup-admin-card{background:#fff;border:1px solid #dcdcde;border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.06)}.wup-admin-card strong{display:block;font-size:30px;line-height:1.2}.wup-admin-card span{color:#646970}.wup-admin-table{background:#fff;border:1px solid #dcdcde;border-radius:16px;padding:12px;overflow:auto}.wup-admin-table table{width:100%;border-collapse:collapse}.wup-admin-table th,.wup-admin-table td{padding:10px;border-bottom:1px solid #eee;text-align:right;vertical-align:top}.wup-admin input,.wup-admin select,.wup-admin textarea{margin:3px;max-width:100%}.wup-admin textarea{width:260px}
+@media(max-width:900px){.wup-admin-grid{grid-template-columns:1fr 1fr}}
+
+/* WUP 1.0.3 - Professional Ticket Desk */
+.wup-ticket-admin .wup-ticket-stats .wup-admin-card{border-radius:18px;background:linear-gradient(135deg,#fff,#f8f9ff);border-color:#e7e8f3}.wup-ticket-filter form{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.wup-ticket-filter input[type=search]{min-width:280px}.wup-ticket-filter select{min-width:150px}.wup-ticket-table table{border-collapse:separate;border-spacing:0}.wup-ticket-table th{font-weight:800;background:#f8f9fb;color:#1d2327}.wup-ticket-table td small{display:block;color:#6b7280;margin-top:5px}.wup-ticket-title{text-decoration:none}.wup-badge{display:inline-flex;align-items:center;justify-content:center;min-height:26px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;line-height:1;background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe}.wup-badge.is-status-open{background:#fff7ed;color:#c2410c;border-color:#fed7aa}.wup-badge.is-status-answered{background:#ecfdf5;color:#047857;border-color:#a7f3d0}.wup-badge.is-status-pending{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}.wup-badge.is-status-closed{background:#f3f4f6;color:#4b5563;border-color:#d1d5db}
+.wup-badge.is-status-paid{background:#ecfdf5;color:#047857;border-color:#a7f3d0}
+.wup-badge.is-status-failed{background:#fef2f2;color:#b91c1c;border-color:#fecaca}.wup-badge.is-priority-urgent{background:#fef2f2;color:#b91c1c;border-color:#fecaca}.wup-badge.is-priority-high{background:#fff1f2;color:#be123c;border-color:#fecdd3}.wup-badge.is-priority-normal{background:#f5f3ff;color:#6d28d9;border-color:#ddd6fe}.wup-badge.is-priority-low{background:#f0fdf4;color:#15803d;border-color:#bbf7d0}.wup-badge.is-department{background:#f8fafc;color:#334155;border-color:#e2e8f0}.wup-ticket-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}.wup-ticket-thread{display:flex;flex-direction:column;gap:16px;min-height:260px}.wup-ticket-message{display:flex;gap:12px;align-items:flex-start}.wup-ticket-message.is-admin{flex-direction:row-reverse}.wup-ticket-avatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#f3f4f6;color:#374151;font-weight:900;box-shadow:inset 0 0 0 1px #e5e7eb}.wup-ticket-message.is-admin .wup-ticket-avatar{background:#2563eb;color:#fff}.wup-ticket-bubble{max-width:74%;padding:13px 15px;border-radius:16px;background:#f7f7f8;border:1px solid #ececec;box-shadow:0 8px 20px rgba(0,0,0,.045)}.wup-ticket-message.is-admin .wup-ticket-bubble{background:#1f2937;color:#fff;border-color:#111827}.wup-ticket-bubble p{font-size:14px;line-height:1.9;margin:8px 0;white-space:pre-wrap}.wup-ticket-bubble time{display:block;color:#6b7280;font-size:12px}.wup-ticket-message.is-admin .wup-ticket-bubble time{color:#d1d5db}.wup-ticket-reply{width:100%!important;max-width:none!important;min-height:160px;border-radius:12px}.wup-ticket-side .wup-admin-card{position:sticky;top:42px}.wup-ticket-side label{display:block;font-weight:700;margin:10px 0}.wup-ticket-side select{width:100%;max-width:none}@media(max-width:1100px){.wup-ticket-layout{grid-template-columns:1fr}.wup-ticket-side .wup-admin-card{position:static}.wup-ticket-bubble{max-width:86%}}@media(max-width:782px){.wup-ticket-filter input[type=search],.wup-ticket-filter select{width:100%;min-width:0}.wup-ticket-bubble{max-width:100%}}
+
+/* WUP 1.0.7 - Admin notifications and ticket font cleanup */
+.wup-admin-alerts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0;}
+.wup-admin-alerts a{display:grid;gap:6px;text-decoration:none;background:linear-gradient(135deg,#f5f3ff,#fff);border:1px solid #ddd6fe;border-radius:16px;padding:16px;color:#1f2937;box-shadow:0 8px 24px rgba(0,0,0,.05);}
+.wup-admin-alerts strong{font-size:26px;line-height:1;color:#6d28d9;}
+.wup-admin-alerts span{font-weight:800;color:#374151;}
+.wup-ticket-single h1{font-size:24px!important;line-height:1.5!important;}
+.wup-ticket-bubble strong{font-size:15px!important;line-height:1.6!important;}
+.wup-ticket-bubble p{font-size:14px!important;line-height:1.9!important;}
+.wup-ticket-side .wup-admin-card p,.wup-ticket-side .wup-admin-card strong{font-size:13px!important;line-height:1.8!important;}
+.wup-admin-card strong{font-size:24px;}
+@media(max-width:900px){.wup-admin-alerts{grid-template-columns:1fr;}}
+
+/* WUP 1.0.9 admin income tabs */
+.wup-admin-tabs{margin:18px 0!important;}
+.wup-admin .wup-inline-admin-form{display:inline-flex;gap:6px;align-items:center;margin:0;}
+.wup-admin .tablenav-pages .button{margin:0 2px 4px 0;}
+
+/* Watan User Panel - professional admin UI/UX */
+.wup-admin{
+  direction:rtl;
+  max-width:1580px;
+  margin-top:24px!important;
+  color:#111827;
+  --wup-admin-primary:#2563eb;
+  --wup-admin-primary-2:#4f46e5;
+  --wup-admin-bg:#f3f6fb;
+  --wup-admin-card:#ffffff;
+  --wup-admin-border:#e5e7eb;
+  --wup-admin-muted:#6b7280;
+  --wup-admin-shadow:0 14px 36px rgba(15,23,42,.08);
+  --wup-admin-radius:20px;
+}
+.wup-admin *{box-sizing:border-box;}
+.wup-admin a{transition:.18s ease;}
+.wup-admin > h1,
+.wup-admin .wup-admin-page-head h1{
+  margin:0!important;
+  font-size:26px!important;
+  line-height:1.5!important;
+  font-weight:900!important;
+  color:#0f172a!important;
+}
+.wup-admin > h1:after{
+  content:"";
+  display:block;
+  width:64px;
+  height:4px;
+  margin:8px 0 0 auto;
+  border-radius:999px;
+  background:linear-gradient(90deg,var(--wup-admin-primary),var(--wup-admin-primary-2));
+}
+.wup-admin-page-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  margin:0 0 20px!important;
+  padding:22px 24px!important;
+  border:1px solid rgba(37,99,235,.12);
+  border-radius:24px;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(37,99,235,.12),transparent 34%),
+    linear-gradient(135deg,#fff,#f8fbff);
+  box-shadow:var(--wup-admin-shadow);
+}
+.wup-admin-page-head p{
+  margin:6px 0 0!important;
+  color:var(--wup-admin-muted);
+  font-size:13px;
+  line-height:1.9;
+}
+.wup-admin-version{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:68px;
+  height:34px;
+  padding:0 12px;
+  border-radius:999px;
+  background:#eff6ff;
+  color:#1d4ed8;
+  border:1px solid #bfdbfe;
+  font-weight:900;
+  direction:ltr;
+}
+.wup-admin-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:16px!important;
+  margin:18px 0!important;
+}
+.wup-admin-grid-compact{margin-top:0!important;}
+.wup-admin-card,
+.wup-admin-table{
+  background:var(--wup-admin-card)!important;
+  border:1px solid var(--wup-admin-border)!important;
+  border-radius:var(--wup-admin-radius)!important;
+  padding:20px!important;
+  box-shadow:var(--wup-admin-shadow)!important;
+  overflow:hidden;
+}
+.wup-admin-card{
+  margin:16px 0!important;
+}
+.wup-admin-card h2,
+.wup-admin-table h2{
+  margin:0 0 14px!important;
+  color:#111827!important;
+  font-size:18px!important;
+  line-height:1.6!important;
+  font-weight:900!important;
+}
+.wup-admin-card p,
+.wup-admin-card .description,
+.wup-admin-muted{
+  color:var(--wup-admin-muted)!important;
+  line-height:1.9!important;
+}
+.wup-stat-card{
+  position:relative;
+  min-height:116px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:8px;
+  background:linear-gradient(145deg,#fff,#f8fafc)!important;
+}
+.wup-stat-card:before{
+  content:"";
+  position:absolute;
+  inset:auto 18px 18px auto;
+  width:42px;
+  height:42px;
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(37,99,235,.14),rgba(79,70,229,.09));
+}
+.wup-admin-card strong{
+  display:block;
+  font-size:30px!important;
+  line-height:1.15!important;
+  color:#0f172a;
+  font-weight:950!important;
+  letter-spacing:-.03em;
+}
+.wup-admin-card span{
+  color:#64748b!important;
+  font-weight:800;
+}
+.wup-admin-alerts{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:16px!important;
+  margin:18px 0!important;
+}
+.wup-admin-alerts a{
+  background:linear-gradient(135deg,#eff6ff,#fff)!important;
+  border:1px solid #bfdbfe!important;
+  border-radius:20px!important;
+  padding:20px!important;
+  text-decoration:none!important;
+  box-shadow:var(--wup-admin-shadow)!important;
+}
+.wup-admin-alerts a:hover{transform:translateY(-2px);border-color:#60a5fa!important;}
+.wup-admin-alerts strong{color:#1d4ed8!important;font-size:28px!important;}
+.wup-admin-layout-2{
+  display:grid;
+  grid-template-columns:minmax(320px,420px) minmax(0,1fr);
+  gap:18px;
+  align-items:start;
+}
+.wup-admin-filter-card{padding:16px!important;}
+.wup-admin-filter,
+.wup-ticket-filter form,
+.wup-admin-card > form:not(.wup-admin-modern-form),
+.wup-inline-admin-form{
+  display:flex!important;
+  align-items:center!important;
+  gap:10px!important;
+  flex-wrap:wrap!important;
+}
+.wup-admin-modern-form{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px!important;
+  align-items:start;
+}
+.wup-admin-modern-form label{
+  display:flex!important;
+  flex-direction:column;
+  gap:7px;
+  color:#374151;
+  font-weight:800;
+  line-height:1.7;
+}
+.wup-admin-modern-form label small{font-weight:500;color:#6b7280;}
+.wup-admin-modern-form p{grid-column:1/-1;margin:4px 0 0!important;}
+.wup-admin-modern-form .wup-check{flex-direction:row!important;align-items:center!important;gap:8px!important;}
+.wup-admin input[type=text],
+.wup-admin input[type=search],
+.wup-admin input[type=email],
+.wup-admin input[type=url],
+.wup-admin input[type=number],
+.wup-admin input[type=date],
+.wup-admin input.regular-text,
+.wup-admin select,
+.wup-admin textarea{
+  min-height:42px!important;
+  max-width:100%!important;
+  margin:0!important;
+  border:1px solid #d1d5db!important;
+  border-radius:12px!important;
+  background:#fff!important;
+  box-shadow:none!important;
+  color:#111827!important;
+  padding:8px 12px!important;
+  font-size:13px!important;
+  line-height:1.7!important;
+}
+.wup-admin textarea{width:100%!important;min-height:120px;}
+.wup-admin input:focus,
+.wup-admin select:focus,
+.wup-admin textarea:focus{
+  border-color:#2563eb!important;
+  box-shadow:0 0 0 3px rgba(37,99,235,.12)!important;
+  outline:0!important;
+}
+.wup-admin .button{
+  border-radius:12px!important;
+  min-height:38px!important;
+  padding:6px 15px!important;
+  font-weight:850!important;
+  border-color:#cbd5e1!important;
+  background:#fff!important;
+  color:#1f2937!important;
+  box-shadow:0 6px 14px rgba(15,23,42,.05)!important;
+}
+.wup-admin .button:hover{
+  border-color:#93c5fd!important;
+  color:#1d4ed8!important;
+  transform:translateY(-1px);
+}
+.wup-admin .button-primary{
+  background:linear-gradient(135deg,#2563eb,#4f46e5)!important;
+  color:#fff!important;
+  border-color:transparent!important;
+  box-shadow:0 10px 22px rgba(37,99,235,.24)!important;
+}
+.wup-admin .button-primary:hover{color:#fff!important;filter:brightness(1.04);}
+.wup-admin .button-link-delete,
+.wup-admin button[style*="#b91c1c"]{
+  color:#dc2626!important;
+  background:#fff1f2!important;
+  border-color:#fecdd3!important;
+}
+.wup-admin-table{
+  margin:18px 0!important;
+  padding:0!important;
+  overflow-x:auto!important;
+}
+.wup-admin-table-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:18px 20px 12px!important;
+  border-bottom:1px solid #eef2f7;
+}
+.wup-admin-table-head h2{margin:0!important;}
+.wup-admin-table-head span{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:28px;
+  padding:4px 10px;
+  border-radius:999px;
+  background:#f1f5f9;
+  color:#475569;
+  font-size:12px;
+  font-weight:900;
+}
+.wup-admin-table table,
+.wup-admin table.widefat{
+  width:100%!important;
+  border-collapse:separate!important;
+  border-spacing:0!important;
+  background:#fff!important;
+  border:0!important;
+}
+.wup-admin-table th,
+.wup-admin-table td,
+.wup-admin table.widefat th,
+.wup-admin table.widefat td{
+  padding:15px 16px!important;
+  border-bottom:1px solid #eef2f7!important;
+  text-align:right!important;
+  vertical-align:middle!important;
+  color:#1f2937!important;
+  font-size:13px!important;
+  line-height:1.9!important;
+}
+.wup-admin-table th,
+.wup-admin table.widefat th{
+  background:#f8fafc!important;
+  color:#334155!important;
+  font-weight:950!important;
+  position:sticky;
+  top:0;
+  z-index:2;
+}
+.wup-admin-table tbody tr,
+.wup-admin table.widefat tbody tr{
+  transition:background-color .16s ease, transform .16s ease;
+}
+.wup-admin-table tbody tr:hover,
+.wup-admin table.widefat tbody tr:hover{
+  background:#f8fbff!important;
+}
+.wup-admin-table td small,
+.wup-admin-table .description{
+  display:block;
+  margin-top:4px;
+  color:#64748b!important;
+}
+.wup-admin-row-form select{min-width:130px;}
+.wup-admin-row-form input[type=url]{min-width:240px;}
+.wup-admin-id{
+  display:inline-flex;
+  min-width:42px;
+  justify-content:center;
+  padding:3px 8px;
+  border-radius:999px;
+  background:#f1f5f9;
+  color:#475569;
+  font-weight:900;
+  direction:ltr;
+}
+.wup-badge{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:28px!important;
+  padding:5px 11px!important;
+  border-radius:999px!important;
+  font-size:12px!important;
+  font-weight:900!important;
+  line-height:1!important;
+  white-space:nowrap;
+}
+.wup-admin-pagination,
+.wup-admin .tablenav-pages{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  gap:8px!important;
+  flex-wrap:wrap!important;
+  margin:14px 0 0!important;
+}
+.wup-admin-pagination{
+  padding:12px 4px 0!important;
+}
+.wup-admin-pagination > span{
+  color:#64748b;
+  font-weight:800;
+  margin-left:8px;
+}
+.wup-pagination-dots{
+  color:#94a3b8;
+  padding:0 3px;
+  font-weight:900;
+}
+.wup-admin .nav-tab-wrapper{
+  border:0!important;
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.wup-admin .nav-tab{
+  border:1px solid #dbeafe!important;
+  background:#fff!important;
+  border-radius:14px!important;
+  padding:9px 16px!important;
+  margin:0!important;
+  font-weight:900!important;
+  color:#334155!important;
+}
+.wup-admin .nav-tab-active{
+  background:linear-gradient(135deg,#2563eb,#4f46e5)!important;
+  color:#fff!important;
+  border-color:transparent!important;
+}
+.wup-admin .notice{
+  border-radius:14px!important;
+  box-shadow:0 8px 20px rgba(15,23,42,.06)!important;
+}
+.wup-admin .form-table{
+  background:#fff;
+  border:1px solid var(--wup-admin-border);
+  border-radius:20px;
+  box-shadow:var(--wup-admin-shadow);
+  overflow:hidden;
+  display:block;
+  padding:12px 18px;
+}
+.wup-admin .form-table tbody,
+.wup-admin .form-table tr{display:block;width:100%;}
+.wup-admin .form-table tr{
+  border-bottom:1px solid #eef2f7;
+  padding:12px 0;
+}
+.wup-admin .form-table tr:last-child{border-bottom:0;}
+.wup-admin .form-table th,
+.wup-admin .form-table td{
+  display:block;
+  width:100%!important;
+  padding:4px 0!important;
+}
+.wup-admin-empty{padding:18px 20px!important;margin:0!important;color:#64748b;}
+@media(max-width:1200px){
+  .wup-admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+  .wup-admin-layout-2{grid-template-columns:1fr;}
+}
+@media(max-width:782px){
+  .wup-admin{margin-left:10px!important;margin-right:10px!important;}
+  .wup-admin-page-head{align-items:flex-start;flex-direction:column;padding:18px!important;border-radius:20px;}
+  .wup-admin-grid,.wup-admin-alerts{grid-template-columns:1fr!important;}
+  .wup-admin-modern-form{grid-template-columns:1fr!important;}
+  .wup-admin-filter,.wup-ticket-filter form,.wup-admin-card > form:not(.wup-admin-modern-form),.wup-inline-admin-form{display:grid!important;grid-template-columns:1fr!important;}
+  .wup-admin input[type=text],.wup-admin input[type=search],.wup-admin input[type=email],.wup-admin input[type=url],.wup-admin input[type=number],.wup-admin input[type=date],.wup-admin select,.wup-admin textarea{width:100%!important;}
+  .wup-admin-table th,.wup-admin-table td{padding:12px 10px!important;white-space:normal!important;}
+  .wup-admin-table{border-radius:18px!important;}
+  .wup-admin-pagination,.wup-admin .tablenav-pages{justify-content:center!important;}
+}

@@ -1,0 +1,26 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local dependencies, builds, and archives
+vendor/
+node_modules/
+build/
+dist/
+*.zip
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+auth.json
+wp-config.php
+
+# Third-party fonts from the private source package are intentionally excluded.
+# Add only fonts whose redistribution license has been verified.
+assets/fonts/*
+!assets/fonts/index.php

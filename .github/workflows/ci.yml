@@ -1,0 +1,58 @@
+name: Quality and security
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    name: PHP and JavaScript syntax
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Show runtimes
+        run: |
+          php --version
+          node --version
+
+      - name: Lint PHP files
+        run: find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/admin.js
+          node --check assets/js/frontend.js
+
+  secret-scan:
+    name: Potential-secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+
+      - name: Install scanner
+        run: python -m pip install --disable-pip-version-check detect-secrets==1.5.0
+
+      - name: Scan tracked files
+        shell: bash
+        run: |
+          detect-secrets scan --all-files --exclude-files 'assets/icons/.*\.svg$' > /tmp/wup-secrets.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          results = json.loads(Path('/tmp/wup-secrets.json').read_text())['results']
+          if results:
+              for path, findings in results.items():
+                  for finding in findings:
+                      print(f"Potential secret: {path}:{finding['line_number']} ({finding['type']})")
+              raise SystemExit(1)
+          print('No potential secrets detected.')
+          PY

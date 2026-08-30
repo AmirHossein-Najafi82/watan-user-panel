@@ -1,0 +1,13 @@
+.git
+.github
+.gitattributes
+.gitignore
+.distignore
+CHANGELOG.md
+CHANGELOG.fa.md
+SECURITY.md
+SECURITY.fa.md
+README.fa.md
+assets/fonts/*.ttf
+assets/fonts/*.woff
+assets/fonts/*.woff2
